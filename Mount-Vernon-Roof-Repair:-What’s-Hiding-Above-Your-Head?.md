@@ -62,7 +62,7 @@ It’s tempting to grab a ladder and tackle small repairs yourself. For minor is
 
 • Improper repairs can void warranties or worsen problems.
 
-Unless you have roofing experience, it’s safer and often more cost-effective to hire a pro for Mount Vernon Roof Repair. Professionals have the right tools, materials, and safety training to ensure the job is done right. [_**Contact Us**_](https://www.618newroof.com/contact) now to Get Free Estimate from experienced roofing professionals.
+Unless you have roofing experience, it’s safer and often more cost-effective to hire a pro for Mount Vernon Roof Repair. Professionals have the right tools, materials, and safety training to ensure the job is done right. [_**Contact Us**_](https://www.618newroof.com/contact) now to get free estimate from experienced roofing professionals.
 
 **Prevent Problems Before they Start**
 
