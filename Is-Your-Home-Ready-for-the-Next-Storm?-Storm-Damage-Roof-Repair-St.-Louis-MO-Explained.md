@@ -52,7 +52,7 @@ Don’t rush onto the roof yourself. Here are the safe steps experts recommend:
 
 **3. Protect Your Property:** Cover exposed areas with tarps if possible to prevent further water intrusion.
 
-4. **[_Contact_](https://www.618newroof.com/contact) Your Insurance Company**: File a claim with all documentation.
+**4. [_Contact_](https://www.618newroof.com/contact) Your Insurance Company**: File a claim with all documentation.
 
 **5. Call a Local Roofing Expert:** Schedule a thorough inspection for professional assessment.
 
