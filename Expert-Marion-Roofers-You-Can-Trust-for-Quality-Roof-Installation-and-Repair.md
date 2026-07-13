@@ -14,7 +14,7 @@ Living in Marion means dealing with unpredictable weather, from strong winds to 
 
 • Done Right the First Time
 
-** Why Choose The Roofing Guys LLC?**
+**Why Choose The Roofing Guys LLC?**
 
 Choosing the right roofing company matters. As dedicated Marion Roofers, we stand out because of our commitment to quality workmanship and customer satisfaction. We don’t cut corners. Every project receives the same careful attention whether it’s a small repair or a complete roof replacement. Our team uses premium materials backed by strong warranties, including lifetime guarantees on many installations. We also complete most jobs in a single day, reducing disruption to your daily life. Homeowners in the area choose us because we communicate clearly, show up on time, and always follow through on our promises.
 
