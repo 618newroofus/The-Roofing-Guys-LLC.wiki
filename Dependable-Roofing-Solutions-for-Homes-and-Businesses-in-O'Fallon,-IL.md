@@ -1,4 +1,4 @@
-_**> The Roofing Guys LLC delivers fast, high-quality roofing services you can trust in O’Fallon and beyond. As your local experts, we make roof projects simple and stress-free.**_
+_** The Roofing Guys LLC delivers fast, high-quality roofing services you can trust in O’Fallon and beyond. As your local experts, we make roof projects simple and stress-free.**_
 
 ![alt](https://cdn.nextjournal.com/data/QmQgbrdbVqsneqTdHN9LgLST7Wn68qDB1ynBfK7YWUvtEy?filename=imgi_13_Metal+Residential+Roof.jpeg&content-type=image/jpeg)
 
