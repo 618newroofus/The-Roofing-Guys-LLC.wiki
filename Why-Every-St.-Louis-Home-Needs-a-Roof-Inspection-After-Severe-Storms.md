@@ -1,4 +1,4 @@
-St. Louis has seen strong weather events. From rain and hail to powerful winds and tornadoes, storms can cause damage that is not always easy to see from the ground. Getting a [Roof Inspection St. Louis](https://www.618newroof.com/) from people who are trusted is one of the ways to protect your home after a storm. Even small damage can get worse over time, leading to fixes, water leaks and problems with the structure if not fixed.
+St. Louis has seen strong weather events. From rain and hail to powerful winds and tornadoes, storms can cause damage that is not always easy to see from the ground. Getting a [_**Roof Inspection St. Louis**_](https://www.618newroof.com/) from people who are trusted is one of the ways to protect your home after a storm. Even small damage can get worse over time, leading to fixes, water leaks and problems with the structure if not fixed.
 
 ![alt](https://assets.sutori.com/user-uploads/image/b941f04e-fb69-4490-aeaf-c426e6e1bb7a/imgi_14_TRG%203.jpeg)
 
