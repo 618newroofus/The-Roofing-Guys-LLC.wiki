@@ -33,7 +33,8 @@ Even if no obvious damage shows, an old roof may need a look. Roof materials las
 **Why Pre-Winter [_Roof Repairs_](https://share.google/3dzkBPOh9Bb55Ql9u) Matter**
 
 Waiting until winter can make roof problems harder and cost more to fix. Snow, ice and freezing temperatures can worsen existing damage. Create new water damage. Getting an inspection before big weather gives you a chance to fix issues when it is easier to work. [_**Contact Us**_](https://www.618newroof.com/contact) today while weather conditions are ideal for roof repairs.
-Choosing the Right Roofing Professional
+
+**Choosing the Right Roofing Professional**
 
 When searching for a roofer in St Louis County, MO, pick a trusted professional who can give an inspection and explain the needed repairs clearly. Ask about licenses, insurance, warranties, experience and the work plan before deciding.
 
