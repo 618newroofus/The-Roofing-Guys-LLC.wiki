@@ -1,4 +1,4 @@
-_** Storms in St Louis can wreak havoc on roofs, making fast action and professional repairs critical. Knowing what signs to watch for, how to work with insurance, and finding the right contractor ensures your home stays safe and secure.**_
+_**Storms in St Louis can wreak havoc on roofs, making fast action and professional repairs critical. Knowing what signs to watch for, how to work with insurance, and finding the right contractor ensures your home stays safe and secure.**_
 
 ![alt](https://assets.sutori.com/user-uploads/image/c0ebe259-75f7-44ce-9c43-817573abf849/imgi_16_TRG%201.jpeg)
 
