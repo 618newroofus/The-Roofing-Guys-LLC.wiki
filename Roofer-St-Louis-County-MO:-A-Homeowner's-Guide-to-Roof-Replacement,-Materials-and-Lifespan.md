@@ -116,7 +116,7 @@ Beyond routine checks, some situations call for a professional inspection. The R
 
 • After hail or high winds, since hail bruises often cannot be seen from the ground
 
-• Before buying or selling a home. Buyers get photos to support negotiation, and sellers can fix small issues before listing.
+• Before buying or selling a home. Buyers get photos to support negotiation, and sellers can fix small issues before listing
 
 • Every year for roofs over 12 to 15 years old
 
